@@ -716,7 +716,7 @@
     "comments": "Colored frequency response leads to spherical imaging and excellent technicalities. Sounds a bit weird, though.",
     "based_on": "Loaner unit",
     "tracker_slug": "mysticraft-myth",
-    "market_value": 854.17,
+    "market_value": 839.14,
     "market_confidence": "High"
   },
   {
@@ -1724,7 +1724,7 @@
     "comments": "A fun U-shape through and through, at the expense of some detail. Fantastic bass and upper-treble extension.",
     "based_on": "Review unit",
     "tracker_slug": "symphonium-meteor",
-    "market_value": 311.73,
+    "market_value": 305.32,
     "market_confidence": "Medium"
   },
   {
@@ -1916,7 +1916,7 @@
     "comments": "Basically the EJ07M with some adjustment to the bass for more clarity.",
     "based_on": "Review unit",
     "tracker_slug": "letshuoer-ej07m-kinda-lava",
-    "market_value": 351.3,
+    "market_value": 374.83,
     "market_confidence": "Medium"
   },
   {
@@ -4364,8 +4364,8 @@
     "comments": "Sounds a little weird. Nice on paper but not great in the ear.",
     "based_on": "Review unit",
     "tracker_slug": "dunu-dn142",
-    "market_value": null,
-    "market_confidence": "Low"
+    "market_value": 125.0,
+    "market_confidence": "Medium"
   },
   {
     "entry_type": "ranked",
@@ -4700,7 +4700,7 @@
     "comments": "New meta style tuning that's a little more forward than the KE4. More depth to sound but also more fatiguing.",
     "based_on": "Super*Review's unit",
     "tracker_slug": "kiwi-ears-astral",
-    "market_value": 168.0,
+    "market_value": 172.5,
     "market_confidence": "High"
   },
   {
@@ -6764,8 +6764,8 @@
     "comments": "A more V-shaped version of the original Pilgrim with scuffed midrange and ear-piercing treble.",
     "based_on": "Review unit",
     "tracker_slug": "elysian-pilgrim",
-    "market_value": 199.56,
-    "market_confidence": "Medium"
+    "market_value": 199.41,
+    "market_confidence": "High"
   },
   {
     "entry_type": "ranked",
@@ -10964,7 +10964,7 @@
     "comments": "A darker version of the Fugaku. Bass resonates a bit more, midrange is slightly more colored, and treble is darker/more upper-treble focused.",
     "based_on": "Brief demo",
     "tracker_slug": "brise-audio-ibuki",
-    "market_value": 6180.0,
+    "market_value": 6137.5,
     "market_confidence": "High"
   },
   {
@@ -13628,7 +13628,7 @@
     "comments": "Thin, reference sound with a slight lack of trebel extension and average imaging.",
     "based_on": "Brief demo",
     "tracker_slug": "lime-ears-aether",
-    "market_value": 88.75,
+    "market_value": 80.0,
     "market_confidence": "High"
   },
   {
@@ -16413,7 +16413,7 @@
     "based_on": "Brief demo",
     "tracker_slug": "ziigaat-horizon",
     "market_value": 212.83,
-    "market_confidence": "High"
+    "market_confidence": "Medium"
   },
   {
     "entry_type": "demoed",
