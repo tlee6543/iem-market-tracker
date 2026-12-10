@@ -140,7 +140,7 @@
     "comments": "More of an all-rounder with better bass compared to the 2021 version, sacrifices some soundstage.",
     "based_on": "Personal unit",
     "tracker_slug": "elysian-annihilator-2023",
-    "market_value": 2310.25,
+    "market_value": 2268.2,
     "market_confidence": "High"
   },
   {
@@ -164,7 +164,7 @@
     "comments": "Exceptional musicality and unfettered driver efficiency.",
     "based_on": "Loaner unit",
     "tracker_slug": "symphonium-zenith",
-    "market_value": 1439.8,
+    "market_value": 1424.75,
     "market_confidence": "High"
   },
   {
@@ -308,8 +308,8 @@
     "comments": "Slightly more tame than the Crimson but more well-rounded as a result. Something like a slightly refined U12t.",
     "based_on": "Show floor unit",
     "tracker_slug": "symphonium-europa",
-    "market_value": 1050.0,
-    "market_confidence": "Low"
+    "market_value": 943.78,
+    "market_confidence": "Medium"
   },
   {
     "entry_type": "ranked",
@@ -358,6 +358,30 @@
     "tracker_slug": "elysian-diva",
     "market_value": 940.19,
     "market_confidence": "Medium"
+  },
+  {
+    "entry_type": "ranked",
+    "iem": "Alpha Omega Omega",
+    "favorite": false,
+    "canonical_name": "Alpha&Omega Omega",
+    "release_year": "2024",
+    "final_score": 7.7,
+    "tonality": "7.3",
+    "bass": "8.0",
+    "midrange": "7.0",
+    "treble": "7.0",
+    "tech": "7.7",
+    "detail": "8.0",
+    "imaging": "8.0",
+    "dynamics": "7.0",
+    "bias": "8.0",
+    "setup": "1DD/4BA/4EST",
+    "price": "$2,700",
+    "comments": "The Elysian Diva's successor. Loses some of the Diva magic but has a touch of its own magic for EDM and female pop.",
+    "based_on": "Loaner unit",
+    "tracker_slug": "alpha-omega-omega",
+    "market_value": 1637.51,
+    "market_confidence": "High"
   },
   {
     "entry_type": "ranked",
@@ -550,6 +574,30 @@
     "tracker_slug": "symphonium-helios-se",
     "market_value": 630.82,
     "market_confidence": "Medium"
+  },
+  {
+    "entry_type": "ranked",
+    "iem": "ThieAudio Clairvoyance MKII",
+    "favorite": false,
+    "canonical_name": "",
+    "release_year": "—",
+    "final_score": 7.4,
+    "tonality": "7.7",
+    "bass": "8.0",
+    "midrange": "8.0",
+    "treble": "7.0",
+    "tech": "7.7",
+    "detail": "8.0",
+    "imaging": "8.0",
+    "dynamics": "7.0",
+    "bias": "7.0",
+    "setup": "2DD/5BA/2EST",
+    "price": "$1,100",
+    "comments": "",
+    "based_on": "Loaner unit",
+    "tracker_slug": "",
+    "market_value": null,
+    "market_confidence": "N/A"
   },
   {
     "entry_type": "ranked",
@@ -860,7 +908,7 @@
     "comments": "Exceptional tuning and treble refinement; sets the benchmark at $400.",
     "based_on": "Loaner",
     "tracker_slug": "yu9-que",
-    "market_value": 383.62,
+    "market_value": 389.86,
     "market_confidence": "High"
   },
   {
@@ -956,8 +1004,8 @@
     "comments": "High textured and engaging listen with some incoherency to the treble response.",
     "based_on": "Review unit",
     "tracker_slug": "effect-audio-perseus",
-    "market_value": null,
-    "market_confidence": "Low"
+    "market_value": 700.0,
+    "market_confidence": "Medium"
   },
   {
     "entry_type": "ranked",
@@ -1028,7 +1076,7 @@
     "comments": "Still perplexingly poor bass performance, but improves upon the Monarch MKII's treble extension noticeably.",
     "based_on": "Crinacle's unit",
     "tracker_slug": "thieaudio-monarch-mkiii",
-    "market_value": 510.0,
+    "market_value": 582.25,
     "market_confidence": "High"
   },
   {
@@ -1916,8 +1964,8 @@
     "comments": "Basically the EJ07M with some adjustment to the bass for more clarity.",
     "based_on": "Review unit",
     "tracker_slug": "letshuoer-ej07m-kinda-lava",
-    "market_value": 374.83,
-    "market_confidence": "Medium"
+    "market_value": 387.7,
+    "market_confidence": "High"
   },
   {
     "entry_type": "ranked",
@@ -2565,7 +2613,7 @@
     "based_on": "—",
     "tracker_slug": "dunu-sa6-mk2",
     "market_value": 265.78,
-    "market_confidence": "High"
+    "market_confidence": "Medium"
   },
   {
     "entry_type": "ranked",
@@ -3068,7 +3116,7 @@
     "comments": "A more muddy Andromeda 2020 that's saving grace is the treble spike.",
     "based_on": "Personal unit",
     "tracker_slug": "campfire-andromeda-pre-2020",
-    "market_value": 478.33,
+    "market_value": 507.5,
     "market_confidence": "High"
   },
   {
@@ -4700,7 +4748,7 @@
     "comments": "New meta style tuning that's a little more forward than the KE4. More depth to sound but also more fatiguing.",
     "based_on": "Super*Review's unit",
     "tracker_slug": "kiwi-ears-astral",
-    "market_value": 172.5,
+    "market_value": 166.0,
     "market_confidence": "High"
   },
   {
@@ -10585,30 +10633,6 @@
   },
   {
     "entry_type": "demoed",
-    "iem": "Alpha Omega Omega",
-    "favorite": false,
-    "canonical_name": "Alpha&Omega Omega",
-    "release_year": "2024",
-    "final_score": null,
-    "tonality": "—",
-    "bass": "—",
-    "midrange": "—",
-    "treble": "—",
-    "tech": "—",
-    "detail": "—",
-    "imaging": "—",
-    "dynamics": "—",
-    "bias": "7",
-    "setup": "—",
-    "price": "—",
-    "comments": "Enveloping yet controlled bass with an aggressive upper-midrange tilt to keep things together. Excellent fun.",
-    "based_on": "Brief demo",
-    "tracker_slug": "alpha-omega-omega",
-    "market_value": 1637.51,
-    "market_confidence": "High"
-  },
-  {
-    "entry_type": "demoed",
     "iem": "AME Mousa",
     "favorite": false,
     "canonical_name": "",
@@ -10964,7 +10988,7 @@
     "comments": "A darker version of the Fugaku. Bass resonates a bit more, midrange is slightly more colored, and treble is darker/more upper-treble focused.",
     "based_on": "Brief demo",
     "tracker_slug": "brise-audio-ibuki",
-    "market_value": 6137.5,
+    "market_value": 6050.0,
     "market_confidence": "High"
   },
   {
@@ -11468,8 +11492,8 @@
     "comments": "",
     "based_on": "Brief demo",
     "tracker_slug": "canpur-cp752b",
-    "market_value": 3625.84,
-    "market_confidence": "Medium"
+    "market_value": 3525.09,
+    "market_confidence": "High"
   },
   {
     "entry_type": "demoed",
@@ -11516,7 +11540,7 @@
     "comments": "",
     "based_on": "Brief demo",
     "tracker_slug": "canpur-silver-flash",
-    "market_value": 102.5,
+    "market_value": 103.0,
     "market_confidence": "High"
   },
   {
@@ -15068,7 +15092,7 @@
     "comments": "L-shaped listen with a smooth sound. Bombastic bass that's missing some texture.",
     "based_on": "Brief demo",
     "tracker_slug": "quill-acoustics-karma",
-    "market_value": 729.38,
+    "market_value": 726.11,
     "market_confidence": "High"
   },
   {
@@ -15529,30 +15553,6 @@
   },
   {
     "entry_type": "demoed",
-    "iem": "ThieAudio Clairvoyance MKII",
-    "favorite": false,
-    "canonical_name": "",
-    "release_year": "—",
-    "final_score": null,
-    "tonality": "—",
-    "bass": "—",
-    "midrange": "—",
-    "treble": "—",
-    "tech": "—",
-    "detail": "—",
-    "imaging": "—",
-    "dynamics": "—",
-    "bias": "—",
-    "setup": "—",
-    "price": "—",
-    "comments": "",
-    "based_on": "Brief demo",
-    "tracker_slug": "",
-    "market_value": null,
-    "market_confidence": "N/A"
-  },
-  {
-    "entry_type": "demoed",
     "iem": "ThieAudio Origin",
     "favorite": false,
     "canonical_name": "",
@@ -15716,8 +15716,8 @@
     "comments": "Very boring and dark albeit safe.",
     "based_on": "Brief demo",
     "tracker_slug": "truthear-pure",
-    "market_value": 61.33,
-    "market_confidence": "Medium"
+    "market_value": 60.93,
+    "market_confidence": "High"
   },
   {
     "entry_type": "demoed",
@@ -16004,7 +16004,7 @@
     "comments": "A departure from UM's house sound for a more conventional, upper-midrange heavy presentation and strong clarity.",
     "based_on": "Brief demo",
     "tracker_slug": "unique-melody-multiverse-mentor",
-    "market_value": 2100.0,
+    "market_value": 2078.25,
     "market_confidence": "Medium"
   },
   {
@@ -16388,7 +16388,7 @@
     "comments": "Excellent rendition of slightly musical sound that builds off the Tea Pro with slightly better treble extension.",
     "based_on": "Brief demo",
     "tracker_slug": "xenns-mangird-tea-pro-se",
-    "market_value": 330.64,
+    "market_value": 322.74,
     "market_confidence": "High"
   },
   {
