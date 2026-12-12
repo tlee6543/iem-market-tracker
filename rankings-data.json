@@ -2564,7 +2564,7 @@
     "comments": "Solid rendition of reference tuning that's missing some upper-treble energy for my neutral/reference. Best thought of as a tool.",
     "based_on": "Loaner unit",
     "tracker_slug": "crinear-reference",
-    "market_value": 263.55,
+    "market_value": 261.9,
     "market_confidence": "High"
   },
   {
@@ -10365,7 +10365,7 @@
     "based_on": "Brief demo",
     "tracker_slug": "64-audio-ocean",
     "market_value": 3500.0,
-    "market_confidence": "Medium"
+    "market_confidence": "Low"
   },
   {
     "entry_type": "demoed",
@@ -10941,7 +10941,7 @@
     "based_on": "Brief demo",
     "tracker_slug": "beyerdynamic-xelento",
     "market_value": 330.0,
-    "market_confidence": "Medium"
+    "market_confidence": "Low"
   },
   {
     "entry_type": "demoed",
@@ -11901,7 +11901,7 @@
     "based_on": "Brief demo",
     "tracker_slug": "dita-prelude",
     "market_value": 112.07,
-    "market_confidence": "Medium"
+    "market_confidence": "Low"
   },
   {
     "entry_type": "demoed",
@@ -12524,7 +12524,7 @@
     "comments": "Good detail, but frequency response is contentious.",
     "based_on": "Brief demo",
     "tracker_slug": "fir-audio-xenon-6",
-    "market_value": 1955.0,
+    "market_value": 1993.75,
     "market_confidence": "High"
   },
   {
