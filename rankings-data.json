@@ -505,6 +505,30 @@
   },
   {
     "entry_type": "ranked",
+    "iem": "ThieAudio Clairvoyance MKII",
+    "favorite": false,
+    "canonical_name": "",
+    "release_year": "—",
+    "final_score": 7.6,
+    "tonality": "7.7",
+    "bass": "8.0",
+    "midrange": "8.0",
+    "treble": "7.0",
+    "tech": "7.7",
+    "detail": "8.0",
+    "imaging": "8.0",
+    "dynamics": "7.0",
+    "bias": "7.5",
+    "setup": "2DD/5BA/2EST",
+    "price": "$1,100",
+    "comments": "Great rendtion of warm and sparkly tuning that builds off the original Clairvoyance without the OG's drawbacks.",
+    "based_on": "Loaner unit",
+    "tracker_slug": "",
+    "market_value": null,
+    "market_confidence": "N/A"
+  },
+  {
+    "entry_type": "ranked",
     "iem": "Softears Karma",
     "favorite": false,
     "canonical_name": "Softears Karma",
@@ -574,30 +598,6 @@
     "tracker_slug": "symphonium-helios-se",
     "market_value": 630.82,
     "market_confidence": "Medium"
-  },
-  {
-    "entry_type": "ranked",
-    "iem": "ThieAudio Clairvoyance MKII",
-    "favorite": false,
-    "canonical_name": "",
-    "release_year": "—",
-    "final_score": 7.4,
-    "tonality": "7.7",
-    "bass": "8.0",
-    "midrange": "8.0",
-    "treble": "7.0",
-    "tech": "7.7",
-    "detail": "8.0",
-    "imaging": "8.0",
-    "dynamics": "7.0",
-    "bias": "7.0",
-    "setup": "2DD/5BA/2EST",
-    "price": "$1,100",
-    "comments": "",
-    "based_on": "Loaner unit",
-    "tracker_slug": "",
-    "market_value": null,
-    "market_confidence": "N/A"
   },
   {
     "entry_type": "ranked",
@@ -3045,7 +3045,7 @@
     "based_on": "Super*Review's unit",
     "tracker_slug": "nicehck-nx8ti",
     "market_value": 203.0,
-    "market_confidence": "High"
+    "market_confidence": "Medium"
   },
   {
     "entry_type": "ranked",
@@ -4555,9 +4555,9 @@
     "price": "$300",
     "comments": "Harman-inspired; nice bass but poor treble extension leads to coarse female vocals presentation.",
     "based_on": "Review unit",
-    "tracker_slug": "",
+    "tracker_slug": "tanchjim-soda",
     "market_value": null,
-    "market_confidence": "N/A"
+    "market_confidence": "Low"
   },
   {
     "entry_type": "ranked",
@@ -7293,7 +7293,7 @@
     "based_on": "headphones.com unit",
     "tracker_slug": "campfire-audio-ara",
     "market_value": 410.7,
-    "market_confidence": "Medium"
+    "market_confidence": "Low"
   },
   {
     "entry_type": "ranked",
@@ -8517,7 +8517,7 @@
     "based_on": "Super*Review's unit",
     "tracker_slug": "sennheiser-ie300",
     "market_value": 70.0,
-    "market_confidence": "Medium"
+    "market_confidence": "Low"
   },
   {
     "entry_type": "ranked",
